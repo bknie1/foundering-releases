@@ -19,6 +19,6 @@ This is a beta, and it is not finished. The downloads are on the [releases page]
 | ![Scotland Road, E deck](screenshots/scotland-road.jpg) | ![The third-class general room](screenshots/third-class.jpg) |
 | ![The engine room](screenshots/engine-room.jpg) | ![Boiler Room 5](screenshots/boiler-room.jpg) |
 | ![Half past one: from the water, off her bow](screenshots/half-past-one.jpg) | ![Ten past two: her lamps are still burning](screenshots/ten-past-two.jpg) |
-| ![The stern, after the lamps have gone](screenshots/the-stern.jpg) | |
+| ![The stern, after the lamps have gone](screenshots/the-stern.jpg) | ![The poker table in the smoking room](screenshots/poker-table.jpg) |
 
 These pictures are from the build now being worked on, so the download that is up may differ from them.
